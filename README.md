@@ -1,6 +1,6 @@
 # Build your own 3D world with AI
 
-English · [简体中文](./README_CN.md)
+English · [简体中文](./README_CN.md) · [Installation and upgrade guide](./INSTALL.md)
 
 > “Put a bench near the garden gate, facing the pond. Leave two meters for people to walk past. Show me a draft first.”
 
